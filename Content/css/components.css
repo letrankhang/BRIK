@@ -314,6 +314,22 @@
     opacity: 0.9;
 }
 
+.brik-auth-row {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+.brik-auth-check {
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    font-size: 13px;
+    color: var(--color-text-secondary);
+    cursor: pointer;
+    user-select: none;
+}
+
 .brik-auth-footer {
     margin-top: 18px;
     padding-top: 14px;

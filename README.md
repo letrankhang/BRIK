@@ -26,6 +26,7 @@ Chọn bài · Viết code ngay trên trình duyệt · Chấm tự động trê
 <br>
 
 [Tính năng](#tính-năng) •
+[Giao diện](#giao-diện) •
 [Công nghệ](#công-nghệ) •
 [Kiến trúc](#kiến-trúc) •
 [Cài đặt](#cài-đặt--chạy) •
@@ -40,9 +41,12 @@ Chọn bài · Viết code ngay trên trình duyệt · Chấm tự động trê
 
 **BRIK** là website luyện lập trình thu nhỏ theo phong cách LeetCode, là đồ án cuối kỳ môn **Lập trình ASP.NET**. Người dùng chọn bài, viết lời giải vào **hàm mẫu có sẵn** bằng **C#**, **Python 3** hoặc **C++**, chạy thử với ví dụ rồi nộp bài. Máy chấm chạy code trong một **sandbox cục bộ trên Windows** (Job Object + tài khoản quyền thấp + firewall) và trả về verdict trong vài giây.
 
-<!-- Gợi ý: thêm ảnh chụp màn hình vào Content/images/ rồi bỏ comment dòng dưới
-<p align="center"><img src="Content/images/screenshot-problem-detail.png" alt="Trang làm bài" width="90%"></p>
--->
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="Content/images/screenshots/problem-detail-dark.png">
+    <img src="Content/images/screenshots/problem-detail.png" alt="Trang làm bài: đề bài, trình soạn code và kết quả chấm" width="90%">
+  </picture>
+</p>
 
 ## Tính năng
 
@@ -82,6 +86,51 @@ Chọn bài · Viết code ngay trên trình duyệt · Chấm tự động trê
 | **RE** | Runtime Error |
 | **CE** | Compilation Error |
 
+</td>
+</tr>
+</table>
+
+## Giao diện
+
+<table>
+<tr>
+<td width="50%" align="center">
+<a href="Content/images/screenshots/home.png"><img src="Content/images/screenshots/home.png" alt="Trang chủ"></a>
+<br><sub><b>Trang chủ</b></sub>
+</td>
+<td width="50%" align="center">
+<a href="Content/images/screenshots/problems.png"><img src="Content/images/screenshots/problems.png" alt="Danh sách bài tập"></a>
+<br><sub><b>Danh sách bài tập</b></sub>
+</td>
+</tr>
+<tr>
+<td width="50%" align="center">
+<a href="Content/images/screenshots/submission-detail.png"><img src="Content/images/screenshots/submission-detail.png" alt="Chi tiết bài nộp"></a>
+<br><sub><b>Chi tiết bài nộp</b></sub>
+</td>
+<td width="50%" align="center">
+<a href="Content/images/screenshots/discussion.png"><img src="Content/images/screenshots/discussion.png" alt="Thảo luận dưới mỗi bài"></a>
+<br><sub><b>Thảo luận dưới mỗi bài</b></sub>
+</td>
+</tr>
+<tr>
+<td width="50%" align="center">
+<a href="Content/images/screenshots/leaderboard.png"><img src="Content/images/screenshots/leaderboard.png" alt="Bảng xếp hạng"></a>
+<br><sub><b>Bảng xếp hạng</b></sub>
+</td>
+<td width="50%" align="center">
+<a href="Content/images/screenshots/profile.png"><img src="Content/images/screenshots/profile.png" alt="Hồ sơ cá nhân"></a>
+<br><sub><b>Hồ sơ cá nhân</b></sub>
+</td>
+</tr>
+<tr>
+<td width="50%" align="center">
+<a href="Content/images/screenshots/admin-dashboard.png"><img src="Content/images/screenshots/admin-dashboard.png" alt="Quản trị: tổng quan"></a>
+<br><sub><b>Quản trị: tổng quan</b></sub>
+</td>
+<td width="50%" align="center">
+<a href="Content/images/screenshots/admin-problems.png"><img src="Content/images/screenshots/admin-problems.png" alt="Quản trị: danh sách bài toán"></a>
+<br><sub><b>Quản trị: danh sách bài toán</b></sub>
 </td>
 </tr>
 </table>

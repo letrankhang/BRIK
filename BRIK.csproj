@@ -184,12 +184,12 @@
   <ItemGroup>
     <Content Include="Site.Master" />
     <Content Include="Default.aspx" />
-    <Content Include="Leaderboard.aspx" />
+    <Content Include="Leaderboard\Default.aspx" />
     <Content Include="Content\css\pages\leaderboard.css" />
-    <Content Include="Sitemap.aspx" />
-    <Content Include="Terms.aspx" />
-    <Content Include="Privacy.aspx" />
-    <Content Include="Help.aspx" />
+    <Content Include="Info\Sitemap.aspx" />
+    <Content Include="Info\Terms.aspx" />
+    <Content Include="Info\Privacy.aspx" />
+    <Content Include="Info\Help.aspx" />
     <Content Include="Content\css\pages\info-pages.css" />
     <Content Include="Controls\Layout\StreakBadge.ascx" />
     <Content Include="Controls\Layout\UserMenu.ascx" />
@@ -209,8 +209,8 @@
     <Content Include="Admin\Tags.aspx" />
     <Content Include="Admin\Users.aspx" />
     <Content Include="Admin\Submissions.aspx" />
-    <Content Include="Error.aspx" />
-    <Content Include="NotFound.aspx" />
+    <Content Include="Errors\Error.aspx" />
+    <Content Include="Errors\NotFound.aspx" />
     <Content Include="Account\Register.aspx" />
     <Content Include="Account\Login.aspx" />
     <Content Include="Account\Logout.aspx" />
@@ -258,18 +258,18 @@
     <Compile Include="Common\SubmissionDisplay.cs" />
     <Compile Include="Common\SubmitButton.cs" />
     <Compile Include="Common\ValidationDisplay.cs" />
-    <Compile Include="Error.aspx.cs">
+    <Compile Include="Errors\Error.aspx.cs">
       <DependentUpon>Error.aspx</DependentUpon>
       <SubType>ASPXCodeBehind</SubType>
     </Compile>
-    <Compile Include="Error.aspx.designer.cs">
+    <Compile Include="Errors\Error.aspx.designer.cs">
       <DependentUpon>Error.aspx</DependentUpon>
     </Compile>
-    <Compile Include="NotFound.aspx.cs">
+    <Compile Include="Errors\NotFound.aspx.cs">
       <DependentUpon>NotFound.aspx</DependentUpon>
       <SubType>ASPXCodeBehind</SubType>
     </Compile>
-    <Compile Include="NotFound.aspx.designer.cs">
+    <Compile Include="Errors\NotFound.aspx.designer.cs">
       <DependentUpon>NotFound.aspx</DependentUpon>
     </Compile>
     <Compile Include="Account\Register.aspx.cs">
@@ -428,39 +428,39 @@
     <Compile Include="Default.aspx.designer.cs">
       <DependentUpon>Default.aspx</DependentUpon>
     </Compile>
-    <Compile Include="Leaderboard.aspx.cs">
-      <DependentUpon>Leaderboard.aspx</DependentUpon>
+    <Compile Include="Leaderboard\Default.aspx.cs">
+      <DependentUpon>Default.aspx</DependentUpon>
       <SubType>ASPXCodeBehind</SubType>
     </Compile>
-    <Compile Include="Leaderboard.aspx.designer.cs">
-      <DependentUpon>Leaderboard.aspx</DependentUpon>
+    <Compile Include="Leaderboard\Default.aspx.designer.cs">
+      <DependentUpon>Default.aspx</DependentUpon>
     </Compile>
-    <Compile Include="Sitemap.aspx.cs">
+    <Compile Include="Info\Sitemap.aspx.cs">
       <DependentUpon>Sitemap.aspx</DependentUpon>
       <SubType>ASPXCodeBehind</SubType>
     </Compile>
-    <Compile Include="Sitemap.aspx.designer.cs">
+    <Compile Include="Info\Sitemap.aspx.designer.cs">
       <DependentUpon>Sitemap.aspx</DependentUpon>
     </Compile>
-    <Compile Include="Terms.aspx.cs">
+    <Compile Include="Info\Terms.aspx.cs">
       <DependentUpon>Terms.aspx</DependentUpon>
       <SubType>ASPXCodeBehind</SubType>
     </Compile>
-    <Compile Include="Terms.aspx.designer.cs">
+    <Compile Include="Info\Terms.aspx.designer.cs">
       <DependentUpon>Terms.aspx</DependentUpon>
     </Compile>
-    <Compile Include="Privacy.aspx.cs">
+    <Compile Include="Info\Privacy.aspx.cs">
       <DependentUpon>Privacy.aspx</DependentUpon>
       <SubType>ASPXCodeBehind</SubType>
     </Compile>
-    <Compile Include="Privacy.aspx.designer.cs">
+    <Compile Include="Info\Privacy.aspx.designer.cs">
       <DependentUpon>Privacy.aspx</DependentUpon>
     </Compile>
-    <Compile Include="Help.aspx.cs">
+    <Compile Include="Info\Help.aspx.cs">
       <DependentUpon>Help.aspx</DependentUpon>
       <SubType>ASPXCodeBehind</SubType>
     </Compile>
-    <Compile Include="Help.aspx.designer.cs">
+    <Compile Include="Info\Help.aspx.designer.cs">
       <DependentUpon>Help.aspx</DependentUpon>
     </Compile>
     <Compile Include="Controls\Layout\StreakBadge.ascx.cs">

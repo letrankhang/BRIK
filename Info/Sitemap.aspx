@@ -60,7 +60,7 @@
                         </a>
                     </li>
                     <li>
-                        <a class="sm-link" href="~/Leaderboard.aspx" runat="server">
+                        <a class="sm-link" href="~/Leaderboard/Default.aspx" runat="server">
                             <span class="sm-link__label">Bảng xếp hạng</span>
                             <i data-lucide="arrow-up-right" class="sm-link__arrow" aria-hidden="true"></i>
                         </a>
@@ -118,31 +118,31 @@
                 </div>
                 <ul class="sm-list">
                     <li>
-                        <a class="sm-link" href="~/Help.aspx#getting-started" runat="server">
+                        <a class="sm-link" href="~/Info/Help.aspx#getting-started" runat="server">
                             <span class="sm-link__label">Bắt đầu nhanh</span>
                             <i data-lucide="arrow-up-right" class="sm-link__arrow" aria-hidden="true"></i>
                         </a>
                     </li>
                     <li>
-                        <a class="sm-link" href="~/Help.aspx#verdicts" runat="server">
+                        <a class="sm-link" href="~/Info/Help.aspx#verdicts" runat="server">
                             <span class="sm-link__label">Ý nghĩa kết quả chấm</span>
                             <i data-lucide="arrow-up-right" class="sm-link__arrow" aria-hidden="true"></i>
                         </a>
                     </li>
                     <li>
-                        <a class="sm-link" href="~/Help.aspx#languages" runat="server">
+                        <a class="sm-link" href="~/Info/Help.aspx#languages" runat="server">
                             <span class="sm-link__label">Ngôn ngữ hỗ trợ</span>
                             <i data-lucide="arrow-up-right" class="sm-link__arrow" aria-hidden="true"></i>
                         </a>
                     </li>
                     <li>
-                        <a class="sm-link" href="~/Help.aspx#scoring" runat="server">
+                        <a class="sm-link" href="~/Info/Help.aspx#scoring" runat="server">
                             <span class="sm-link__label">Cách tính điểm</span>
                             <i data-lucide="arrow-up-right" class="sm-link__arrow" aria-hidden="true"></i>
                         </a>
                     </li>
                     <li>
-                        <a class="sm-link" href="~/Help.aspx#faq" runat="server">
+                        <a class="sm-link" href="~/Info/Help.aspx#faq" runat="server">
                             <span class="sm-link__label">Câu hỏi thường gặp</span>
                             <i data-lucide="arrow-up-right" class="sm-link__arrow" aria-hidden="true"></i>
                         </a>
@@ -157,19 +157,19 @@
                 </div>
                 <ul class="sm-list">
                     <li>
-                        <a class="sm-link" href="~/Help.aspx" runat="server">
+                        <a class="sm-link" href="~/Info/Help.aspx" runat="server">
                             <span class="sm-link__label">Trung tâm trợ giúp</span>
                             <i data-lucide="arrow-up-right" class="sm-link__arrow" aria-hidden="true"></i>
                         </a>
                     </li>
                     <li>
-                        <a class="sm-link" href="~/Terms.aspx" runat="server">
+                        <a class="sm-link" href="~/Info/Terms.aspx" runat="server">
                             <span class="sm-link__label">Điều khoản sử dụng</span>
                             <i data-lucide="arrow-up-right" class="sm-link__arrow" aria-hidden="true"></i>
                         </a>
                     </li>
                     <li>
-                        <a class="sm-link" href="~/Privacy.aspx" runat="server">
+                        <a class="sm-link" href="~/Info/Privacy.aspx" runat="server">
                             <span class="sm-link__label">Quyền riêng tư</span>
                             <i data-lucide="arrow-up-right" class="sm-link__arrow" aria-hidden="true"></i>
                         </a>

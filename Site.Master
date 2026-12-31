@@ -56,7 +56,7 @@
                                 <a
                                     id="lnkNavLeaderboard"
                                     class="brik-nav-link"
-                                    href="~/Leaderboard.aspx"
+                                    href="~/Leaderboard/Default.aspx"
                                     runat="server"><span>Bảng xếp hạng</span></a>
                             </li>
                             <asp:PlaceHolder ID="phNavAdmin" runat="server" Visible="false">
@@ -153,11 +153,11 @@
                             <div class="app-footer__col" data-reveal>
                                 <h2 class="app-footer__heading">Khám phá</h2>
                                 <ul class="app-footer__list">
-                                    <li><a href="~/Leaderboard.aspx" runat="server">Bảng xếp hạng</a></li>
+                                    <li><a href="~/Leaderboard/Default.aspx" runat="server">Bảng xếp hạng</a></li>
                                     <asp:PlaceHolder ID="phFooterMember" runat="server" Visible="false">
                                         <li><a href="~/Account/Profile.aspx#submissions" runat="server">Lịch sử nộp bài</a></li>
                                     </asp:PlaceHolder>
-                                    <li><a href="~/Sitemap.aspx" runat="server">Sitemap</a></li>
+                                    <li><a href="~/Info/Sitemap.aspx" runat="server">Sitemap</a></li>
                                 </ul>
                             </div>
                             <div class="app-footer__col" data-reveal>
@@ -177,11 +177,11 @@
                     <div class="app-footer__bottom">
                         <p class="app-footer__copyright">Bản quyền © 2026 BRIK. Bảo lưu mọi quyền.</p>
                         <div class="app-footer__legal">
-                            <a href="~/Terms.aspx" runat="server" class="app-footer__legal-btn">Điều khoản</a>
+                            <a href="~/Info/Terms.aspx" runat="server" class="app-footer__legal-btn">Điều khoản</a>
                             <span class="app-footer__sep" aria-hidden="true">·</span>
-                            <a href="~/Privacy.aspx" runat="server" class="app-footer__legal-btn">Quyền riêng tư</a>
+                            <a href="~/Info/Privacy.aspx" runat="server" class="app-footer__legal-btn">Quyền riêng tư</a>
                             <span class="app-footer__sep" aria-hidden="true">·</span>
-                            <a href="~/Help.aspx" runat="server" class="app-footer__legal-btn">Hỗ trợ</a>
+                            <a href="~/Info/Help.aspx" runat="server" class="app-footer__legal-btn">Hỗ trợ</a>
                         </div>
                     </div>
                 </footer>
@@ -195,10 +195,10 @@
                     <div class="app-footer__inner">
                         <p class="app-footer__copy">Bản quyền © 2026 BRIK. Bảo lưu mọi quyền.</p>
                         <nav class="app-footer__nav" aria-label="Liên kết chân trang">
-                            <a href="~/Help.aspx" runat="server" class="app-footer__btn">Hỗ trợ</a>
-                            <a href="~/Terms.aspx" runat="server" class="app-footer__btn">Điều khoản</a>
-                            <a href="~/Privacy.aspx" runat="server" class="app-footer__btn">Quyền riêng tư</a>
-                            <a href="~/Sitemap.aspx" runat="server" class="app-footer__btn">Sitemap</a>
+                            <a href="~/Info/Help.aspx" runat="server" class="app-footer__btn">Hỗ trợ</a>
+                            <a href="~/Info/Terms.aspx" runat="server" class="app-footer__btn">Điều khoản</a>
+                            <a href="~/Info/Privacy.aspx" runat="server" class="app-footer__btn">Quyền riêng tư</a>
+                            <a href="~/Info/Sitemap.aspx" runat="server" class="app-footer__btn">Sitemap</a>
                         </nav>
                     </div>
                 </footer>

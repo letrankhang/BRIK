@@ -1,5 +1,5 @@
 <%@ Page Title="Đăng nhập" Language="C#" MasterPageFile="~/Site.Master" AutoEventWireup="true" Async="true" CodeBehind="Login.aspx.cs" Inherits="BRIK.Account.Login" %>
-<%@ Register Src="~/Controls/LoginForm.ascx" TagPrefix="uc" TagName="LoginForm" %>
+<%@ Register Src="~/Controls/Auth/LoginForm.ascx" TagPrefix="uc" TagName="LoginForm" %>
 
 <asp:Content ContentPlaceHolderID="MainContent" runat="server">
     <section class="brik-auth-page" aria-labelledby="loginTitle">

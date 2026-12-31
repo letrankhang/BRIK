@@ -3,8 +3,8 @@
 <%@ Import Namespace="BRIK.Common" %>
 
 <asp:Content ContentPlaceHolderID="HeadContent" runat="server">
-    <link rel="stylesheet" href="<%: Asset.Url("~/Content/css/breadcrumb.css") %>" />
-    <link rel="stylesheet" href="<%: Asset.Url("~/Content/css/info-pages.css") %>" />
+    <link rel="stylesheet" href="<%: Asset.Url("~/Content/css/components/breadcrumb.css") %>" />
+    <link rel="stylesheet" href="<%: Asset.Url("~/Content/css/pages/info-pages.css") %>" />
 </asp:Content>
 
 <asp:Content ContentPlaceHolderID="MainContent" runat="server">
@@ -52,7 +52,7 @@
 
                 <section id="acceptance" class="info-section" aria-labelledby="acceptance-title">
                     <h2 id="acceptance-title" class="info-section__title"><span class="info-section__num">1</span>Chấp nhận điều khoản</h2>
-                    <p>Bạn có thể xem danh sách bài, đề bài và bảng xếp hạng mà không cần tài khoản. Các tính năng chạy thử, nộp bài, xem lịch sử và bình luận yêu cầu đăng nhập. Việc tiếp tục sử dụng BRIK đồng nghĩa với việc bạn đã đọc và đồng ý với điều khoản này cùng <a href="~/Privacy.aspx" runat="server">Chính sách quyền riêng tư</a>.</p>
+                    <p>Bạn có thể xem danh sách bài, đề bài và bảng xếp hạng mà không cần tài khoản. Các tính năng chạy thử, nộp bài, xem lịch sử và bình luận yêu cầu đăng nhập. Việc tiếp tục sử dụng BRIK đồng nghĩa với việc bạn đã đọc và đồng ý với điều khoản này cùng <a href="~/Info/Privacy.aspx" runat="server">Chính sách quyền riêng tư</a>.</p>
                 </section>
 
                 <section id="account" class="info-section" aria-labelledby="account-title">
@@ -113,7 +113,7 @@
 
                 <div class="info-footnote">
                     <p>
-                        Có thắc mắc về điều khoản? Xem <a href="~/Help.aspx" runat="server">Trung tâm trợ giúp</a> hoặc liên hệ quản trị viên của hệ thống.
+                        Có thắc mắc về điều khoản? Xem <a href="~/Info/Help.aspx" runat="server">Trung tâm trợ giúp</a> hoặc liên hệ quản trị viên của hệ thống.
                     </p>
                 </div>
             </div>

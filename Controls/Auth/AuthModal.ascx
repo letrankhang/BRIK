@@ -1,6 +1,6 @@
 <%@ Control Language="C#" AutoEventWireup="true" CodeBehind="AuthModal.ascx.cs" Inherits="BRIK.Controls.AuthModal" %>
-<%@ Register Src="~/Controls/LoginForm.ascx" TagPrefix="uc" TagName="LoginForm" %>
-<%@ Register Src="~/Controls/RegisterForm.ascx" TagPrefix="uc" TagName="RegisterForm" %>
+<%@ Register Src="~/Controls/Auth/LoginForm.ascx" TagPrefix="uc" TagName="LoginForm" %>
+<%@ Register Src="~/Controls/Auth/RegisterForm.ascx" TagPrefix="uc" TagName="RegisterForm" %>
 <div id="brikAuthModal" class="brik-modal" data-auto-open="<%: AutoOpenTab %>" hidden>
     <div class="brik-modal__dialog" role="dialog" aria-modal="true" aria-labelledby="brikAuthModalTitle" aria-describedby="brikAuthModalSub" tabindex="-1">
         <button type="button" class="brik-modal__close" data-auth-modal-close="true" aria-label="Đóng" title="Đóng">

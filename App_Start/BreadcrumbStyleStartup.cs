@@ -10,7 +10,7 @@ using BRIK.Common;
 namespace BRIK.App_Start
 {
     /// <summary>
-    /// Attaches <c>~/Content/css/breadcrumb.css</c> to <see cref="BRIK.Problems.Detail"/> additively
+    /// Attaches <c>~/Content/css/components/breadcrumb.css</c> to <see cref="BRIK.Problems.Detail"/> additively
     /// without modifying <c>Problems/Detail.aspx</c>, <c>Site.Master</c>, or existing CSS files.
     /// </summary>
     public static class BreadcrumbStyleStartup
@@ -65,7 +65,7 @@ namespace BRIK.App_Start
                 }
 
                 var link = new HtmlLink();
-                link.Href = Asset.Url("~/Content/css/breadcrumb.css");
+                link.Href = Asset.Url("~/Content/css/components/breadcrumb.css");
                 link.Attributes["rel"] = "stylesheet";
                 page.Header.Controls.Add(link);
             }

@@ -9,7 +9,7 @@ namespace BRIK.Controls
 {
     /// <summary>
     /// CodeMirror 5 editor with a C# / Python 3 / C++ dropdown. Switching language happens on the client
-    /// (Scripts/editor.js): the starter code of every language is embedded in data-templates, and the editor asks
+    /// (Scripts/components/editor.js): the starter code of every language is embedded in data-templates, and the editor asks
     /// for confirmation before overwriting code the user has edited. The code is posted through a
     /// HiddenField; the selected language through the dropdown.
     /// </summary>

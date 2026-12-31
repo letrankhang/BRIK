@@ -1,5 +1,5 @@
 <%@ Page Title="Đăng ký tài khoản" Language="C#" MasterPageFile="~/Site.Master" AutoEventWireup="true" Async="true" CodeBehind="Register.aspx.cs" Inherits="BRIK.Account.Register" %>
-<%@ Register Src="~/Controls/RegisterForm.ascx" TagPrefix="uc" TagName="RegisterForm" %>
+<%@ Register Src="~/Controls/Auth/RegisterForm.ascx" TagPrefix="uc" TagName="RegisterForm" %>
 
 <asp:Content ContentPlaceHolderID="MainContent" runat="server">
     <section class="brik-auth-page" aria-labelledby="registerTitle">

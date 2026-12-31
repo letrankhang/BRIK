@@ -206,10 +206,16 @@ sequenceDiagram
 ```
 BRIK/
 ├── Account/  Admin/  Problems/  Submissions/   # các trang .aspx
-├── Controls/            # User Control: CodeEditor, VerdictBadge, ProblemDiscussion, ...
+├── Leaderboard/  Info/  Errors/   # bảng xếp hạng | Help, Terms, Privacy, Sitemap | trang lỗi
+├── Controls/            # User Control, chia theo tính năng
+│   ├── Auth/  Layout/   # AuthModal, LoginForm, ... | UserMenu, FlashMessage, StreakBadge
+│   └── Problems/  Submissions/   # CodeEditor, ProblemDiscussion, ... | VerdictBadge, ...
 ├── App_Start/           # DependencyConfig: đăng ký DI, scope theo request
 ├── Common/  Security/   # adapter phụ thuộc System.Web (HttpCurrentUser, Flash, ...)
-├── Content/  Scripts/   # CSS, JS, font, ảnh, CodeMirror
+├── Content/
+│   ├── css/             # core/ (nền chung), components/ (dùng lại), pages/ (riêng từng trang)
+│   └── fonts/  images/  lib/   # font, ảnh, CSS thư viện (Bootstrap, CodeMirror)
+├── Scripts/             # core/, components/, pages/, lib/ (Bootstrap, CodeMirror, Lucide)
 ├── BRIK.Domain/
 ├── BRIK.Application/
 ├── BRIK.Infrastructure/

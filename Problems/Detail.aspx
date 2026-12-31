@@ -2,17 +2,17 @@
     CodeBehind="Detail.aspx.cs" Inherits="BRIK.Problems.Detail" %>
 <%@ MasterType VirtualPath="~/Site.Master" %>
 <%@ Import Namespace="BRIK.Common" %>
-<%@ Register Src="~/Controls/DifficultyBadge.ascx" TagPrefix="uc" TagName="DifficultyBadge" %>
-<%@ Register Src="~/Controls/CodeEditor.ascx" TagPrefix="uc" TagName="CodeEditor" %>
-<%@ Register Src="~/Controls/ProblemDiscussion.ascx" TagPrefix="uc" TagName="ProblemDiscussion" %>
-<%@ Register Src="~/Controls/StreakBadge.ascx" TagPrefix="uc" TagName="StreakBadge" %>
-<%@ Register Src="~/Controls/UserMenu.ascx" TagPrefix="uc" TagName="UserMenu" %>
+<%@ Register Src="~/Controls/Problems/DifficultyBadge.ascx" TagPrefix="uc" TagName="DifficultyBadge" %>
+<%@ Register Src="~/Controls/Problems/CodeEditor.ascx" TagPrefix="uc" TagName="CodeEditor" %>
+<%@ Register Src="~/Controls/Problems/ProblemDiscussion.ascx" TagPrefix="uc" TagName="ProblemDiscussion" %>
+<%@ Register Src="~/Controls/Layout/StreakBadge.ascx" TagPrefix="uc" TagName="StreakBadge" %>
+<%@ Register Src="~/Controls/Layout/UserMenu.ascx" TagPrefix="uc" TagName="UserMenu" %>
 
 <asp:Content ContentPlaceHolderID="HeadContent" runat="server">
     <link rel="stylesheet" href="<%: ResolveUrl("~/Content/lib/codemirror/codemirror.css") %>" />
     <link rel="stylesheet" href="<%: ResolveUrl("~/Content/lib/codemirror/theme/dracula.css") %>" />
-    <link rel="stylesheet" href="<%: Asset.Url("~/Content/css/problem-detail.css") %>" />
-    <link rel="stylesheet" href="<%: Asset.Url("~/Content/css/problem-discussion.css") %>" />
+    <link rel="stylesheet" href="<%: Asset.Url("~/Content/css/pages/problem-detail.css") %>" />
+    <link rel="stylesheet" href="<%: Asset.Url("~/Content/css/pages/problem-discussion.css") %>" />
 </asp:Content>
 
 <asp:Content ContentPlaceHolderID="MainContent" runat="server">
@@ -534,6 +534,6 @@
     <script src="<%: ResolveUrl("~/Scripts/lib/codemirror/codemirror.js") %>"></script>
     <script src="<%: ResolveUrl("~/Scripts/lib/codemirror/mode/clike/clike.js") %>"></script>
     <script src="<%: ResolveUrl("~/Scripts/lib/codemirror/mode/python/python.js") %>"></script>
-    <script src="<%: Asset.Url("~/Scripts/editor.js") %>"></script>
-    <script src="<%: Asset.Url("~/Scripts/problem-detail.js") %>"></script>
+    <script src="<%: Asset.Url("~/Scripts/components/editor.js") %>"></script>
+    <script src="<%: Asset.Url("~/Scripts/pages/problem-detail.js") %>"></script>
 </asp:Content>

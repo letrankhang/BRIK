@@ -123,9 +123,9 @@
     </Reference>
   </ItemGroup>
   <ItemGroup>
-    <Content Include="Content\css\submission-detail.css" />
-    <Content Include="Content\css\submissions-list.css" />
-    <Content Include="Content\css\submissions-table.css" />
+    <Content Include="Content\css\pages\submission-detail.css" />
+    <Content Include="Content\css\pages\submissions-list.css" />
+    <Content Include="Content\css\components\submissions-table.css" />
     <Content Include="Global.asax" />
     <Compile Include="Global.asax.cs">
       <DependentUpon>Global.asax</DependentUpon>
@@ -161,23 +161,23 @@
   <ItemGroup>
     <Content Include="Problems\Default.aspx" />
     <Content Include="Problems\Detail.aspx" />
-    <Content Include="Controls\CodeEditor.ascx" />
-    <Content Include="Content\css\breadcrumb.css" />
-    <Content Include="Content\css\problems-list.css" />
-    <Content Include="Content\css\problem-detail.css" />
-    <Content Include="Content\css\problem-discussion.css" />
+    <Content Include="Controls\Problems\CodeEditor.ascx" />
+    <Content Include="Content\css\components\breadcrumb.css" />
+    <Content Include="Content\css\pages\problems-list.css" />
+    <Content Include="Content\css\pages\problem-detail.css" />
+    <Content Include="Content\css\pages\problem-discussion.css" />
     <Content Include="Content\lib\codemirror\codemirror.css" />
     <Content Include="Content\lib\codemirror\theme\dracula.css" />
     <Content Include="Content\lib\codemirror\theme\monokai.css" />
-    <Content Include="Scripts\editor.js" />
-    <Content Include="Scripts\problem-detail.js" />
+    <Content Include="Scripts\components\editor.js" />
+    <Content Include="Scripts\pages\problem-detail.js" />
     <Content Include="Scripts\lib\codemirror\codemirror.js" />
     <Content Include="Scripts\lib\codemirror\mode\clike\clike.js" />
     <Content Include="Scripts\lib\codemirror\mode\python\python.js" />
   </ItemGroup>
   <ItemGroup>
-    <Content Include="Content\bootstrap.min.css" />
-    <Content Include="Scripts\bootstrap.bundle.min.js" />
+    <Content Include="Content\lib\bootstrap\bootstrap.min.css" />
+    <Content Include="Scripts\lib\bootstrap\bootstrap.bundle.min.js" />
     <Content Include="Web.config" />
   </ItemGroup>
   <!-- T06: UI shell (Site.Master with role-based navbar, home page, shared CSS/JS/fonts/images) -->
@@ -185,22 +185,22 @@
     <Content Include="Site.Master" />
     <Content Include="Default.aspx" />
     <Content Include="Leaderboard.aspx" />
-    <Content Include="Content\css\leaderboard.css" />
+    <Content Include="Content\css\pages\leaderboard.css" />
     <Content Include="Sitemap.aspx" />
     <Content Include="Terms.aspx" />
     <Content Include="Privacy.aspx" />
     <Content Include="Help.aspx" />
-    <Content Include="Content\css\info-pages.css" />
-    <Content Include="Controls\StreakBadge.ascx" />
-    <Content Include="Controls\UserMenu.ascx" />
-    <Content Include="Content\css\tokens.css" />
-    <Content Include="Content\css\bootstrap-bridge.css" />
-    <Content Include="Content\css\fonts.css" />
-    <Content Include="Content\css\base.css" />
-    <Content Include="Content\css\app.css" />
-    <Content Include="Content\css\components.css" />
-    <Content Include="Content\css\landing.css" />
-    <Content Include="Content\css\admin.css" />
+    <Content Include="Content\css\pages\info-pages.css" />
+    <Content Include="Controls\Layout\StreakBadge.ascx" />
+    <Content Include="Controls\Layout\UserMenu.ascx" />
+    <Content Include="Content\css\core\tokens.css" />
+    <Content Include="Content\css\core\bootstrap-bridge.css" />
+    <Content Include="Content\css\core\fonts.css" />
+    <Content Include="Content\css\core\base.css" />
+    <Content Include="Content\css\core\app.css" />
+    <Content Include="Content\css\components\components.css" />
+    <Content Include="Content\css\pages\landing.css" />
+    <Content Include="Content\css\pages\admin.css" />
     <Content Include="Admin\Admin.Master" />
     <Content Include="Admin\Default.aspx" />
     <Content Include="Admin\Problems.aspx" />
@@ -216,15 +216,15 @@
     <Content Include="Account\Logout.aspx" />
     <Content Include="Account\Profile.aspx" />
     <Content Include="Account\ChangePassword.aspx" />
-    <Content Include="Content\css\profile.css" />
-    <Content Include="Controls\FlashMessage.ascx" />
-    <Content Include="Controls\DifficultyBadge.ascx" />
-    <Content Include="Controls\ProblemDiscussion.ascx" />
-    <Content Include="Controls\VerdictBadge.ascx" />
-    <Content Include="Controls\SubmissionHistoryTable.ascx" />
-    <Content Include="Controls\LoginForm.ascx" />
-    <Content Include="Controls\RegisterForm.ascx" />
-    <Content Include="Controls\AuthModal.ascx" />
+    <Content Include="Content\css\pages\profile.css" />
+    <Content Include="Controls\Layout\FlashMessage.ascx" />
+    <Content Include="Controls\Problems\DifficultyBadge.ascx" />
+    <Content Include="Controls\Problems\ProblemDiscussion.ascx" />
+    <Content Include="Controls\Submissions\VerdictBadge.ascx" />
+    <Content Include="Controls\Submissions\SubmissionHistoryTable.ascx" />
+    <Content Include="Controls\Auth\LoginForm.ascx" />
+    <Content Include="Controls\Auth\RegisterForm.ascx" />
+    <Content Include="Controls\Auth\AuthModal.ascx" />
     <Content Include="Content\fonts\inter-latin-ext-wght-normal.woff2" />
     <Content Include="Content\fonts\inter-latin-wght-normal.woff2" />
     <Content Include="Content\fonts\inter-vietnamese-wght-normal.woff2" />
@@ -238,13 +238,13 @@
     <Content Include="Content\images\lang\cpp.svg" />
     <Content Include="Content\images\lang\csharp.svg" />
     <Content Include="Content\images\lang\python.svg" />
-    <Content Include="Scripts\theme-init.js" />
-    <Content Include="Scripts\site.js" />
-    <Content Include="Scripts\profile.js" />
-    <Content Include="Scripts\admin.js" />
-    <Content Include="Scripts\editor-demo.js" />
-    <Content Include="Scripts\submission-detail.js" />
-    <Content Include="Scripts\submissions-table.js" />
+    <Content Include="Scripts\core\theme-init.js" />
+    <Content Include="Scripts\core\site.js" />
+    <Content Include="Scripts\pages\profile.js" />
+    <Content Include="Scripts\pages\admin.js" />
+    <Content Include="Scripts\pages\editor-demo.js" />
+    <Content Include="Scripts\pages\submission-detail.js" />
+    <Content Include="Scripts\components\submissions-table.js" />
     <Content Include="Scripts\lib\lucide\lucide.min.js" />
   </ItemGroup>
   <ItemGroup>
@@ -309,11 +309,11 @@
     </Compile>
     <Compile Include="Security\FormsAuthHelper.cs" />
     <Compile Include="Security\StreakContext.cs" />
-    <Compile Include="Controls\FlashMessage.ascx.cs">
+    <Compile Include="Controls\Layout\FlashMessage.ascx.cs">
       <DependentUpon>FlashMessage.ascx</DependentUpon>
       <SubType>ASPXCodeBehind</SubType>
     </Compile>
-    <Compile Include="Controls\FlashMessage.ascx.designer.cs">
+    <Compile Include="Controls\Layout\FlashMessage.ascx.designer.cs">
       <DependentUpon>FlashMessage.ascx</DependentUpon>
     </Compile>
     <Compile Include="Problems\Detail.aspx.cs">
@@ -323,39 +323,39 @@
     <Compile Include="Problems\Detail.aspx.designer.cs">
       <DependentUpon>Detail.aspx</DependentUpon>
     </Compile>
-    <Compile Include="Controls\CodeEditor.ascx.cs">
+    <Compile Include="Controls\Problems\CodeEditor.ascx.cs">
       <DependentUpon>CodeEditor.ascx</DependentUpon>
       <SubType>ASPXCodeBehind</SubType>
     </Compile>
-    <Compile Include="Controls\CodeEditor.ascx.designer.cs">
+    <Compile Include="Controls\Problems\CodeEditor.ascx.designer.cs">
       <DependentUpon>CodeEditor.ascx</DependentUpon>
     </Compile>
-    <Compile Include="Controls\DifficultyBadge.ascx.cs">
+    <Compile Include="Controls\Problems\DifficultyBadge.ascx.cs">
       <DependentUpon>DifficultyBadge.ascx</DependentUpon>
       <SubType>ASPXCodeBehind</SubType>
     </Compile>
-    <Compile Include="Controls\DifficultyBadge.ascx.designer.cs">
+    <Compile Include="Controls\Problems\DifficultyBadge.ascx.designer.cs">
       <DependentUpon>DifficultyBadge.ascx</DependentUpon>
     </Compile>
-    <Compile Include="Controls\ProblemDiscussion.ascx.cs">
+    <Compile Include="Controls\Problems\ProblemDiscussion.ascx.cs">
       <DependentUpon>ProblemDiscussion.ascx</DependentUpon>
       <SubType>ASPXCodeBehind</SubType>
     </Compile>
-    <Compile Include="Controls\ProblemDiscussion.ascx.designer.cs">
+    <Compile Include="Controls\Problems\ProblemDiscussion.ascx.designer.cs">
       <DependentUpon>ProblemDiscussion.ascx</DependentUpon>
     </Compile>
-    <Compile Include="Controls\VerdictBadge.ascx.cs">
+    <Compile Include="Controls\Submissions\VerdictBadge.ascx.cs">
       <DependentUpon>VerdictBadge.ascx</DependentUpon>
       <SubType>ASPXCodeBehind</SubType>
     </Compile>
-    <Compile Include="Controls\VerdictBadge.ascx.designer.cs">
+    <Compile Include="Controls\Submissions\VerdictBadge.ascx.designer.cs">
       <DependentUpon>VerdictBadge.ascx</DependentUpon>
     </Compile>
-    <Compile Include="Controls\SubmissionHistoryTable.ascx.cs">
+    <Compile Include="Controls\Submissions\SubmissionHistoryTable.ascx.cs">
       <DependentUpon>SubmissionHistoryTable.ascx</DependentUpon>
       <SubType>ASPXCodeBehind</SubType>
     </Compile>
-    <Compile Include="Controls\SubmissionHistoryTable.ascx.designer.cs">
+    <Compile Include="Controls\Submissions\SubmissionHistoryTable.ascx.designer.cs">
       <DependentUpon>SubmissionHistoryTable.ascx</DependentUpon>
     </Compile>
     <Compile Include="Site.Master.cs">
@@ -463,43 +463,43 @@
     <Compile Include="Help.aspx.designer.cs">
       <DependentUpon>Help.aspx</DependentUpon>
     </Compile>
-    <Compile Include="Controls\StreakBadge.ascx.cs">
+    <Compile Include="Controls\Layout\StreakBadge.ascx.cs">
       <DependentUpon>StreakBadge.ascx</DependentUpon>
       <SubType>ASPXCodeBehind</SubType>
     </Compile>
-    <Compile Include="Controls\StreakBadge.ascx.designer.cs">
+    <Compile Include="Controls\Layout\StreakBadge.ascx.designer.cs">
       <DependentUpon>StreakBadge.ascx</DependentUpon>
     </Compile>
-    <Compile Include="Controls\UserMenu.ascx.cs">
+    <Compile Include="Controls\Layout\UserMenu.ascx.cs">
       <DependentUpon>UserMenu.ascx</DependentUpon>
       <SubType>ASPXCodeBehind</SubType>
     </Compile>
-    <Compile Include="Controls\UserMenu.ascx.designer.cs">
+    <Compile Include="Controls\Layout\UserMenu.ascx.designer.cs">
       <DependentUpon>UserMenu.ascx</DependentUpon>
     </Compile>
-    <Compile Include="Controls\LoginForm.ascx.cs">
+    <Compile Include="Controls\Auth\LoginForm.ascx.cs">
       <DependentUpon>LoginForm.ascx</DependentUpon>
       <SubType>ASPXCodeBehind</SubType>
     </Compile>
-    <Compile Include="Controls\LoginForm.ascx.designer.cs">
+    <Compile Include="Controls\Auth\LoginForm.ascx.designer.cs">
       <DependentUpon>LoginForm.ascx</DependentUpon>
     </Compile>
-    <Compile Include="Controls\RegisterForm.ascx.cs">
+    <Compile Include="Controls\Auth\RegisterForm.ascx.cs">
       <DependentUpon>RegisterForm.ascx</DependentUpon>
       <SubType>ASPXCodeBehind</SubType>
     </Compile>
-    <Compile Include="Controls\RegisterForm.ascx.designer.cs">
+    <Compile Include="Controls\Auth\RegisterForm.ascx.designer.cs">
       <DependentUpon>RegisterForm.ascx</DependentUpon>
     </Compile>
-    <Compile Include="Controls\AuthModal.ascx.cs">
+    <Compile Include="Controls\Auth\AuthModal.ascx.cs">
       <DependentUpon>AuthModal.ascx</DependentUpon>
       <SubType>ASPXCodeBehind</SubType>
     </Compile>
-    <Compile Include="Controls\AuthModal.ascx.designer.cs">
+    <Compile Include="Controls\Auth\AuthModal.ascx.designer.cs">
       <DependentUpon>AuthModal.ascx</DependentUpon>
     </Compile>
-    <Compile Include="Controls\AuthRedirectMode.cs" />
-    <Compile Include="Controls\AuthModalSignal.cs" />
+    <Compile Include="Controls\Auth\AuthRedirectMode.cs" />
+    <Compile Include="Controls\Auth\AuthModalSignal.cs" />
     <Compile Include="Problems\Default.aspx.cs">
       <DependentUpon>Default.aspx</DependentUpon>
       <SubType>ASPXCodeBehind</SubType>
@@ -525,7 +525,7 @@
     </ProjectReference>
   </ItemGroup>
   <ItemGroup>
-    <Content Include="Content\bootstrap.min.css.map" />
+    <Content Include="Content\lib\bootstrap\bootstrap.min.css.map" />
     <None Include=".editorconfig" />
     <Content Include="AppSettings.secrets.config" />
     <Content Include="ConnectionStrings.config" />
@@ -534,7 +534,7 @@
          Both are None, so neither is ever published (the server gets its own ConnectionStrings.config).
          IIS Express runs from the project folder, so the real file only needs to exist on disk. -->
     <None Include="ConnectionStrings.example.config" />
-    <Content Include="Scripts\bootstrap.bundle.min.js.map" />
+    <Content Include="Scripts\lib\bootstrap\bootstrap.bundle.min.js.map" />
     <None Include="Web.Debug.config">
       <DependentUpon>Web.config</DependentUpon>
     </None>

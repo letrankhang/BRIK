@@ -1,9 +1,9 @@
 <%@ Master Language="C#" MasterPageFile="~/Site.Master" AutoEventWireup="true" CodeBehind="Admin.Master.cs" Inherits="BRIK.Admin.AdminMaster" %>
 <%@ Import Namespace="BRIK.Common" %>
-<%@ Register Src="~/Controls/UserMenu.ascx" TagPrefix="uc" TagName="UserMenu" %>
+<%@ Register Src="~/Controls/Layout/UserMenu.ascx" TagPrefix="uc" TagName="UserMenu" %>
 
 <asp:Content ContentPlaceHolderID="HeadContent" runat="server">
-    <link rel="stylesheet" href="<%: Asset.Url("~/Content/css/admin.css") %>" />
+    <link rel="stylesheet" href="<%: Asset.Url("~/Content/css/pages/admin.css") %>" />
     <asp:ContentPlaceHolder ID="AdminHead" runat="server" />
 </asp:Content>
 
@@ -164,6 +164,6 @@
 </asp:Content>
 
 <asp:Content ContentPlaceHolderID="ScriptsContent" runat="server">
-    <script src="<%: Asset.Url("~/Scripts/admin.js") %>"></script>
+    <script src="<%: Asset.Url("~/Scripts/pages/admin.js") %>"></script>
     <asp:ContentPlaceHolder ID="AdminScripts" runat="server" />
 </asp:Content>

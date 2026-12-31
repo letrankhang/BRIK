@@ -312,14 +312,14 @@
 
 .profile-lang-icon--cpp {
     color: #004482;
-    -webkit-mask: url("../images/lang/cpp.svg") no-repeat center / contain;
-    mask: url("../images/lang/cpp.svg") no-repeat center / contain;
+    -webkit-mask: url("../../images/lang/cpp.svg") no-repeat center / contain;
+    mask: url("../../images/lang/cpp.svg") no-repeat center / contain;
 }
 
 .profile-lang-icon--cs {
     color: #68217A;
-    -webkit-mask: url("../images/lang/csharp.svg") no-repeat center / contain;
-    mask: url("../images/lang/csharp.svg") no-repeat center / contain;
+    -webkit-mask: url("../../images/lang/csharp.svg") no-repeat center / contain;
+    mask: url("../../images/lang/csharp.svg") no-repeat center / contain;
 }
 
 :root[data-theme="dark"] .profile-lang-icon--cpp { color: #60A5FA; }

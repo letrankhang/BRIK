@@ -50,7 +50,7 @@ namespace BRIK
 
         /// <summary>
         /// Switches the page to the home-page look: dark theme locked, transparent header over a grid
-        /// background, no theme toggle. The page must also load Content/css/landing.css (HeadContent).
+        /// background, no theme toggle. The page must also load Content/css/pages/landing.css (HeadContent).
         /// </summary>
         public void UseLandingLayout()
         {
@@ -64,7 +64,7 @@ namespace BRIK
         /// <summary>
         /// Switches the page to the Admin workspace shell: hides the public header, footer, and
         /// guest auth modal, and marks the root element with <see cref="AdminCssClass"/>.
-        /// The nested master page loads Content/css/admin.css and Scripts/admin.js.
+        /// The nested master page loads Content/css/pages/admin.css and Scripts/pages/admin.js.
         /// </summary>
         public void UseAdminLayout()
         {

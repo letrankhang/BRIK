@@ -8,7 +8,7 @@ namespace BRIK.Common
 {
     /// <summary>
     /// Server-side presentation helpers for forms that use Validation Controls, so the error state
-    /// is visible even without JavaScript (Scripts/site.js does the same on the client).
+    /// is visible even without JavaScript (Scripts/core/site.js does the same on the client).
     /// </summary>
     public static class ValidationDisplay
     {

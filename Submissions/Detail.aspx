@@ -4,8 +4,8 @@
 
 <asp:Content ContentPlaceHolderID="HeadContent" runat="server">
     <link rel="stylesheet" href="<%: ResolveUrl("~/Content/lib/codemirror/codemirror.css") %>" />
-    <link rel="stylesheet" href="<%: Asset.Url("~/Content/css/breadcrumb.css") %>" />
-    <link rel="stylesheet" href="<%: Asset.Url("~/Content/css/submission-detail.css") %>" />
+    <link rel="stylesheet" href="<%: Asset.Url("~/Content/css/components/breadcrumb.css") %>" />
+    <link rel="stylesheet" href="<%: Asset.Url("~/Content/css/pages/submission-detail.css") %>" />
 </asp:Content>
 
 <asp:Content ContentPlaceHolderID="MainContent" runat="server">
@@ -163,5 +163,5 @@
     <script src="<%: ResolveUrl("~/Scripts/lib/codemirror/codemirror.js") %>"></script>
     <script src="<%: ResolveUrl("~/Scripts/lib/codemirror/mode/clike/clike.js") %>"></script>
     <script src="<%: ResolveUrl("~/Scripts/lib/codemirror/mode/python/python.js") %>"></script>
-    <script src="<%: Asset.Url("~/Scripts/submission-detail.js") %>"></script>
+    <script src="<%: Asset.Url("~/Scripts/pages/submission-detail.js") %>"></script>
 </asp:Content>

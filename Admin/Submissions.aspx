@@ -4,7 +4,7 @@
 <%@ Import Namespace="BRIK.Domain.Enums" %>
 
 <asp:Content ContentPlaceHolderID="AdminHead" runat="server">
-    <link rel="stylesheet" href="<%: Asset.Url("~/Content/css/submissions-table.css") %>" />
+    <link rel="stylesheet" href="<%: Asset.Url("~/Content/css/components/submissions-table.css") %>" />
 </asp:Content>
 
 <asp:Content ContentPlaceHolderID="AdminContent" runat="server">

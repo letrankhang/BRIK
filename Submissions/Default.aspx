@@ -1,12 +1,12 @@
 <%@ Page Title="Lịch sử nộp bài" Language="C#" MasterPageFile="~/Site.Master" AutoEventWireup="true" Async="true"
     CodeBehind="Default.aspx.cs" Inherits="BRIK.Submissions.Default" %>
 <%@ Import Namespace="BRIK.Common" %>
-<%@ Register Src="~/Controls/SubmissionHistoryTable.ascx" TagPrefix="uc" TagName="SubmissionHistoryTable" %>
+<%@ Register Src="~/Controls/Submissions/SubmissionHistoryTable.ascx" TagPrefix="uc" TagName="SubmissionHistoryTable" %>
 
 <asp:Content ContentPlaceHolderID="HeadContent" runat="server">
-    <link rel="stylesheet" href="<%: Asset.Url("~/Content/css/breadcrumb.css") %>" />
-    <link rel="stylesheet" href="<%: Asset.Url("~/Content/css/submissions-table.css") %>" />
-    <link rel="stylesheet" href="<%: Asset.Url("~/Content/css/submissions-list.css") %>" />
+    <link rel="stylesheet" href="<%: Asset.Url("~/Content/css/components/breadcrumb.css") %>" />
+    <link rel="stylesheet" href="<%: Asset.Url("~/Content/css/components/submissions-table.css") %>" />
+    <link rel="stylesheet" href="<%: Asset.Url("~/Content/css/pages/submissions-list.css") %>" />
 </asp:Content>
 
 <asp:Content ContentPlaceHolderID="MainContent" runat="server">
@@ -71,5 +71,5 @@
 </asp:Content>
 
 <asp:Content ContentPlaceHolderID="ScriptsContent" runat="server">
-    <script src="<%: Asset.Url("~/Scripts/submissions-table.js") %>"></script>
+    <script src="<%: Asset.Url("~/Scripts/components/submissions-table.js") %>"></script>
 </asp:Content>

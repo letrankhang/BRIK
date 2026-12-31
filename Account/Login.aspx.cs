@@ -8,7 +8,7 @@ namespace BRIK.Account
 {
     /// <summary>
     /// Stand-alone sign-in page: Forms Authentication loginUrl and the no-JavaScript fallback of
-    /// the header auth modal. The form itself is Controls/LoginForm.ascx.
+    /// the header auth modal. The form itself is Controls/Auth/LoginForm.ascx.
     /// </summary>
     public partial class Login : Page
     {

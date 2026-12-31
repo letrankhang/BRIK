@@ -316,13 +316,13 @@
 }
 
 .detail-lang-icon--cpp {
-    -webkit-mask: url("../images/lang/cpp.svg") no-repeat center / contain;
-    mask: url("../images/lang/cpp.svg") no-repeat center / contain;
+    -webkit-mask: url("../../images/lang/cpp.svg") no-repeat center / contain;
+    mask: url("../../images/lang/cpp.svg") no-repeat center / contain;
 }
 
 .detail-lang-icon--cs {
-    -webkit-mask: url("../images/lang/csharp.svg") no-repeat center / contain;
-    mask: url("../images/lang/csharp.svg") no-repeat center / contain;
+    -webkit-mask: url("../../images/lang/csharp.svg") no-repeat center / contain;
+    mask: url("../../images/lang/csharp.svg") no-repeat center / contain;
 }
 
 .detail-lang-img {

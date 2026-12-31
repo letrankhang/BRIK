@@ -5,7 +5,7 @@ using BRIK.Common;
 namespace BRIK.Controls
 {
     /// <summary>
-    /// Renders the pending one-time <see cref="FlashNotice"/> of Site.Master. Scripts/site.js turns the
+    /// Renders the pending one-time <see cref="FlashNotice"/> of Site.Master. Scripts/core/site.js turns the
     /// element carrying data-brik-toast into a toast (BRIK.toast); without JavaScript it stays an alert.
     /// </summary>
     /// <remarks>

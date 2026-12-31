@@ -4,8 +4,8 @@
 <%@ Import Namespace="BRIK.Common" %>
 
 <asp:Content ContentPlaceHolderID="HeadContent" runat="server">
-    <link rel="stylesheet" href="<%: Asset.Url("~/Content/css/problems-list.css") %>" />
-    <link rel="stylesheet" href="<%: Asset.Url("~/Content/css/leaderboard.css") %>" />
+    <link rel="stylesheet" href="<%: Asset.Url("~/Content/css/pages/problems-list.css") %>" />
+    <link rel="stylesheet" href="<%: Asset.Url("~/Content/css/pages/leaderboard.css") %>" />
 </asp:Content>
 
 <asp:Content ContentPlaceHolderID="MainContent" runat="server">

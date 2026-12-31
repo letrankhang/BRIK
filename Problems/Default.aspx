@@ -1,10 +1,10 @@
 <%@ Page Title="Bài tập" Language="C#" MasterPageFile="~/Site.Master" AutoEventWireup="true" Async="true"
     CodeBehind="Default.aspx.cs" Inherits="BRIK.Problems.Default" %>
 <%@ Import Namespace="BRIK.Common" %>
-<%@ Register Src="~/Controls/DifficultyBadge.ascx" TagPrefix="uc" TagName="DifficultyBadge" %>
+<%@ Register Src="~/Controls/Problems/DifficultyBadge.ascx" TagPrefix="uc" TagName="DifficultyBadge" %>
 
 <asp:Content ContentPlaceHolderID="HeadContent" runat="server">
-    <link rel="stylesheet" href="<%: Asset.Url("~/Content/css/problems-list.css") %>" />
+    <link rel="stylesheet" href="<%: Asset.Url("~/Content/css/pages/problems-list.css") %>" />
 </asp:Content>
 
 <asp:Content ContentPlaceHolderID="MainContent" runat="server">

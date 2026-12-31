@@ -1,7 +1,7 @@
 <%@ Page Title="Danh sách bài toán" Language="C#" MasterPageFile="~/Admin/Admin.Master" AutoEventWireup="true" CodeBehind="Problems.aspx.cs" Inherits="BRIK.Admin.Problems" Async="true" %>
 <%@ Import Namespace="BRIK.Application.Admin" %>
 <%@ Import Namespace="BRIK.Domain.Enums" %>
-<%@ Register Src="~/Controls/DifficultyBadge.ascx" TagPrefix="uc" TagName="DifficultyBadge" %>
+<%@ Register Src="~/Controls/Problems/DifficultyBadge.ascx" TagPrefix="uc" TagName="DifficultyBadge" %>
 
 <asp:Content ContentPlaceHolderID="AdminHead" runat="server">
 </asp:Content>

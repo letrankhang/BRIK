@@ -2,7 +2,7 @@
 <%@ MasterType VirtualPath="~/Site.Master" %>
 <%@ Import Namespace="BRIK.Common" %>
 <asp:Content ContentPlaceHolderID="HeadContent" runat="server">
-    <link rel="stylesheet" href="<%: Asset.Url("~/Content/css/landing.css") %>" />
+    <link rel="stylesheet" href="<%: Asset.Url("~/Content/css/pages/landing.css") %>" />
 </asp:Content>
 
 <asp:Content ContentPlaceHolderID="MainContent" runat="server">
@@ -247,5 +247,5 @@
 </asp:Content>
 
 <asp:Content ContentPlaceHolderID="ScriptsContent" runat="server">
-    <script src="<%: Asset.Url("~/Scripts/editor-demo.js") %>"></script>
+    <script src="<%: Asset.Url("~/Scripts/pages/editor-demo.js") %>"></script>
 </asp:Content>

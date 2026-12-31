@@ -6,7 +6,7 @@ namespace BRIK.Account
 {
     /// <summary>
     /// Stand-alone registration page and the no-JavaScript fallback of the header auth modal.
-    /// The form itself is Controls/RegisterForm.ascx.
+    /// The form itself is Controls/Auth/RegisterForm.ascx.
     /// </summary>
     public partial class Register : Page
     {

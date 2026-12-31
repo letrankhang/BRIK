@@ -1,24 +1,24 @@
 ﻿<%@ Master Language="C#" AutoEventWireup="true" CodeBehind="Site.Master.cs" Inherits="BRIK.SiteMaster" %>
 <%@ Import Namespace="BRIK.Common" %>
-<%@ Register Src="~/Controls/UserMenu.ascx" TagPrefix="uc" TagName="UserMenu" %>
-<%@ Register Src="~/Controls/StreakBadge.ascx" TagPrefix="uc" TagName="StreakBadge" %>
-<%@ Register Src="~/Controls/FlashMessage.ascx" TagPrefix="uc" TagName="FlashMessage" %>
-<%@ Register Src="~/Controls/AuthModal.ascx" TagPrefix="uc" TagName="AuthModal" %>
+<%@ Register Src="~/Controls/Layout/UserMenu.ascx" TagPrefix="uc" TagName="UserMenu" %>
+<%@ Register Src="~/Controls/Layout/StreakBadge.ascx" TagPrefix="uc" TagName="StreakBadge" %>
+<%@ Register Src="~/Controls/Layout/FlashMessage.ascx" TagPrefix="uc" TagName="FlashMessage" %>
+<%@ Register Src="~/Controls/Auth/AuthModal.ascx" TagPrefix="uc" TagName="AuthModal" %>
 <!DOCTYPE html>
 <html lang="vi" id="htmlRoot" runat="server">
     <head runat="server">
         <meta charset="utf-8" />
         <meta name="viewport" content="width=device-width, initial-scale=1" />
         <asp:PlaceHolder runat="server">
-            <script src="<%: Asset.Url("~/Scripts/theme-init.js") %>"></script>
+            <script src="<%: Asset.Url("~/Scripts/core/theme-init.js") %>"></script>
             <link rel="icon" type="image/png" href="<%: Asset.Url("~/Content/images/favicon-32.png") %>" />
-            <link rel="stylesheet" href="<%: Asset.Url("~/Content/bootstrap.min.css") %>" />
-            <link rel="stylesheet" href="<%: Asset.Url("~/Content/css/fonts.css") %>" />
-            <link rel="stylesheet" href="<%: Asset.Url("~/Content/css/tokens.css") %>" />
-            <link rel="stylesheet" href="<%: Asset.Url("~/Content/css/bootstrap-bridge.css") %>" />
-            <link rel="stylesheet" href="<%: Asset.Url("~/Content/css/base.css") %>" />
-            <link rel="stylesheet" href="<%: Asset.Url("~/Content/css/app.css") %>" />
-            <link rel="stylesheet" href="<%: Asset.Url("~/Content/css/components.css") %>" />
+            <link rel="stylesheet" href="<%: Asset.Url("~/Content/lib/bootstrap/bootstrap.min.css") %>" />
+            <link rel="stylesheet" href="<%: Asset.Url("~/Content/css/core/fonts.css") %>" />
+            <link rel="stylesheet" href="<%: Asset.Url("~/Content/css/core/tokens.css") %>" />
+            <link rel="stylesheet" href="<%: Asset.Url("~/Content/css/core/bootstrap-bridge.css") %>" />
+            <link rel="stylesheet" href="<%: Asset.Url("~/Content/css/core/base.css") %>" />
+            <link rel="stylesheet" href="<%: Asset.Url("~/Content/css/core/app.css") %>" />
+            <link rel="stylesheet" href="<%: Asset.Url("~/Content/css/components/components.css") %>" />
         </asp:PlaceHolder>
         <asp:ContentPlaceHolder ID="HeadContent" runat="server" />
     </head>
@@ -206,9 +206,9 @@
 
             <uc:AuthModal ID="ucAuthModal" runat="server" />
         </form>
-        <script src="<%: Asset.Url("~/Scripts/bootstrap.bundle.min.js") %>"></script>
+        <script src="<%: Asset.Url("~/Scripts/lib/bootstrap/bootstrap.bundle.min.js") %>"></script>
         <script src="<%: Asset.Url("~/Scripts/lib/lucide/lucide.min.js") %>"></script>
-        <script src="<%: Asset.Url("~/Scripts/site.js") %>"></script>
+        <script src="<%: Asset.Url("~/Scripts/core/site.js") %>"></script>
         <asp:ContentPlaceHolder ID="ScriptsContent" runat="server" />
     </body>
 </html>

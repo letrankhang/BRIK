@@ -1,5 +1,5 @@
 ﻿// @ts-nocheck
-// CodeMirror 5 glue for Controls/CodeEditor.ascx. Every setting comes from data-* on the host element
+// CodeMirror 5 glue for Controls/Problems/CodeEditor.ascx. Every setting comes from data-* on the host element
 // (no inline script, CSP friendly):
 //   data-brik-editor       marks the host
 //   data-language          initial language: CSharp | Python | Cpp (values of BRIK.Domain.Enums.Language)

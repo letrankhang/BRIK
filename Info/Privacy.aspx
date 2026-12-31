@@ -124,7 +124,7 @@
 
                 <div class="info-footnote">
                     <p>
-                        Xem thêm <a href="~/Terms.aspx" runat="server">Điều khoản sử dụng</a> và <a href="~/Help.aspx" runat="server">Trung tâm trợ giúp</a>.
+                        Xem thêm <a href="~/Info/Terms.aspx" runat="server">Điều khoản sử dụng</a> và <a href="~/Info/Help.aspx" runat="server">Trung tâm trợ giúp</a>.
                     </p>
                 </div>
             </div>

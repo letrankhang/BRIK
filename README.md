@@ -157,6 +157,7 @@ sequenceDiagram
 ```
 BRIK/
 ├── Account/  Admin/  Problems/  Submissions/   # các trang .aspx
+├── Leaderboard/  Info/  Errors/   # bảng xếp hạng | Help, Terms, Privacy, Sitemap | trang lỗi
 ├── Controls/            # User Control, chia theo tính năng
 │   ├── Auth/  Layout/   # AuthModal, LoginForm, ... | UserMenu, FlashMessage, StreakBadge
 │   └── Problems/  Submissions/   # CodeEditor, ProblemDiscussion, ... | VerdictBadge, ...

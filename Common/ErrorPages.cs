@@ -9,8 +9,8 @@ namespace BRIK.Common
     /// </summary>
     public static class ErrorPages
     {
-        public const string NotFoundPath = "~/NotFound.aspx";
-        public const string ErrorPath = "~/Error.aspx";
+        public const string NotFoundPath = "~/Errors/NotFound.aspx";
+        public const string ErrorPath = "~/Errors/Error.aspx";
         public const string ReferenceItemKey = "BrikErrorReference";
 
         public static string NewReference()

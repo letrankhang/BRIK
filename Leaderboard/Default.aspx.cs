@@ -205,7 +205,7 @@ namespace BRIK
             {
                 phMyRankAuth.Visible = false;
                 phMyRankGuest.Visible = true;
-                lnkMyRankQuick.HRef = ResolveUrl("~/Account/Login.aspx?ReturnUrl=" + Uri.EscapeDataString("~/Leaderboard.aspx"));
+                lnkMyRankQuick.HRef = ResolveUrl("~/Account/Login.aspx?ReturnUrl=" + Uri.EscapeDataString("~/Leaderboard/Default.aspx"));
                 lnkMyRankQuick.Attributes["data-auth-modal"] = "login";
                 return;
             }
@@ -298,7 +298,7 @@ namespace BRIK
                 queryParts.Add("highlight=" + highlightRank.Value.ToString(CultureInfo.InvariantCulture));
             }
 
-            string url = ResolveUrl("~/Leaderboard.aspx");
+            string url = ResolveUrl("~/Leaderboard/Default.aspx");
             if (queryParts.Count > 0)
             {
                 url += "?" + string.Join("&", queryParts);

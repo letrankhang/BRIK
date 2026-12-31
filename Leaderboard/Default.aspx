@@ -1,5 +1,5 @@
 <%@ Page Title="Bảng xếp hạng" Language="C#" MasterPageFile="~/Site.Master" AutoEventWireup="true" Async="true"
-    CodeBehind="Leaderboard.aspx.cs" Inherits="BRIK.Leaderboard" %>
+    CodeBehind="Default.aspx.cs" Inherits="BRIK.Leaderboard" %>
 <%@ Import Namespace="System.Globalization" %>
 <%@ Import Namespace="BRIK.Common" %>
 
@@ -55,7 +55,7 @@
                     <a id="lnkMyRankQuick" runat="server" class="pl-icon-btn pl-icon-btn--accent" data-lb-jump="true" title="Đến hạng của tôi" aria-label="Đến hạng của tôi">
                         <i data-lucide="crosshair" class="pl-icon-btn__icon" aria-hidden="true"></i>
                     </a>
-                    <a href="~/Leaderboard.aspx" runat="server" class="pl-icon-btn" data-lb-refresh="true" title="Đặt lại bộ lọc" aria-label="Đặt lại bộ lọc">
+                    <a href="~/Leaderboard/Default.aspx" runat="server" class="pl-icon-btn" data-lb-refresh="true" title="Đặt lại bộ lọc" aria-label="Đặt lại bộ lọc">
                         <i data-lucide="rotate-ccw" class="pl-icon-btn__icon" aria-hidden="true"></i>
                     </a>
                 </div>

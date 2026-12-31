@@ -223,7 +223,7 @@
                     <ul class="info-list">
                         <li>Mỗi bài chỉ được tính một lần, tại lần <strong>Nộp bài</strong> Accepted đầu tiên. Nộp lại bài đã giải không cộng thêm điểm.</li>
                         <li>Khi bằng điểm, người đạt tổng điểm đó sớm hơn xếp trên; nếu vẫn bằng nhau thì tài khoản tạo sớm hơn xếp trên.</li>
-                        <li>Tài khoản quản trị và tài khoản đang bị khóa không xuất hiện trên <a href="~/Leaderboard.aspx" runat="server">bảng xếp hạng</a>.</li>
+                        <li>Tài khoản quản trị và tài khoản đang bị khóa không xuất hiện trên <a href="~/Leaderboard/Default.aspx" runat="server">bảng xếp hạng</a>.</li>
                     </ul>
                 </section>
 
@@ -281,8 +281,8 @@
                 <div class="info-footnote">
                     <p>
                         Gặp sự cố kỹ thuật hoặc phát hiện lỗi? Vui lòng liên hệ quản trị viên của hệ thống. Xem thêm
-                        <a href="~/Terms.aspx" runat="server">Điều khoản sử dụng</a> và
-                        <a href="~/Privacy.aspx" runat="server">Chính sách quyền riêng tư</a>.
+                        <a href="~/Info/Terms.aspx" runat="server">Điều khoản sử dụng</a> và
+                        <a href="~/Info/Privacy.aspx" runat="server">Chính sách quyền riêng tư</a>.
                     </p>
                 </div>
             </div>

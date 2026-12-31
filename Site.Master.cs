@@ -162,7 +162,7 @@ namespace BRIK
             string path = Request.AppRelativeCurrentExecutionFilePath ?? string.Empty;
             MarkActive(lnkNavHome, path.Equals("~/Default.aspx", StringComparison.OrdinalIgnoreCase));
             MarkActive(lnkNavProblems, StartsWith(path, "~/Problems/"));
-            MarkActive(lnkNavLeaderboard, StartsWith(path, "~/Leaderboard.aspx"));
+            MarkActive(lnkNavLeaderboard, StartsWith(path, "~/Leaderboard/Default.aspx"));
             MarkActive(lnkNavAdmin, StartsWith(path, "~/Admin/"));
         }
 
